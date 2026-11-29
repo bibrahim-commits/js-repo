@@ -1,4 +1,4 @@
-/ 1. Select the elements
+// 1. Select the elements
 const weightInput = document.querySelector('#weight');
 const heightInput = document.querySelector('#height');
 const calcBtn = document.querySelector('#calc-btn');
