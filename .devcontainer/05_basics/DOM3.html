@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body style="background-color: grey; color: beige">
+    <ul class="language">
+        <li>Javascript</li>
+    </ul>
+</body>
+<script>
+    function addlanguage(laname){
+     const lg=   document.createElement('li');
+     lg.innerHTML = `${laname}`
+     document.querySelector('.language').appendChild(lg)
+    }
+    addlanguage("python")
+    addlanguage("DB")
+    // Edit
+  const secondl= document.querySelector("li:nth-child(2)")
+   secondl.innerHTML ="Assembly";
+   const third2 =document.querySelector("li:nth-child(1)")
+   third2.innerHTML="typescript"
+   //remove
+   const lastl = document.querySelector('li:last-child')
+   lastl.remove()
+</script>
+</html>
