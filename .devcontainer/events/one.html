@@ -21,5 +21,28 @@
     </div>
     
 </body>
+<script>
+  document.getElementById("winter").onclick = function(){
+    alert("winter clicked")
+  }
+  document.getElementById("winter").addEventListener("click", function(e){
+    console.log(e);
+  })
+  document.getElementById("photo").addEventListener("click", function(e){
+    console.log("clicked inside ul");
+    e.stopPropagation()
+  })
+  document.getElementById("Google").addEventListener("click", function(e){
+    console.log("google clicked");
+    e.PreventDefault();
+  })
+
+
+ document.querySelector("#px").addEventListener("click", function(e){
+  console.log(e.target.parentNode);
+  let removeIt = e.target.parentNode
+  removeIt.remove()
+})
+</script>
 
 </html>
